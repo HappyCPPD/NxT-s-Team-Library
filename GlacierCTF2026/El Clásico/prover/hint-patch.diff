@@ -1,0 +1,55 @@
+--- a/std/algebra/emulated/sw_emulated/slopes.go
++++ b/std/algebra/emulated/sw_emulated/slopes.go
+@@ -90,6 +90,18 @@
+ 		}
+ 		den := new(big.Int).Mod(in[1], p)
+ 		if den.Sign() == 0 {
++			// challenge patch: exceptional (forged) chord -- free slope
++			num := new(big.Int).Mod(in[0], p)
++			if num.Sign() == 0 {
++				if sv := elcEnv("ELC_SLOPE"); sv != "" {
++					v, ok := new(big.Int).SetString(sv, 10)
++					if !ok {
++						return errors.New("bad ELC_SLOPE")
++					}
++					out[0].Set(v)
++					return nil
++				}
++			}
+ 			out[0].SetInt64(0)
+ 			return nil
+ 		}
+--- a/std/algebra/emulated/sw_emulated/hints.go
++++ b/std/algebra/emulated/sw_emulated/hints.go
+@@ -48,6 +48,31 @@
+ 
+ func decomposeScalarG1(mod *big.Int, inputs []*big.Int, outputs []*big.Int) error {
+ 	return emulated.UnwrapHintContext(mod, inputs, outputs, func(hc emulated.HintContext) error {
++		// --- challenge patch: prover-supplied (dishonest, bounded) decomposition
++		if s1s := elcEnv("ELC_S1"); s1s != "" {
++			moduli := hc.EmulatedModuli()
++			if len(moduli) != 1 {
++				return fmt.Errorf("expecting one modulus, got %d", len(moduli))
++			}
++			_, nativeOutputs := hc.NativeInputsOutputs()
++			_, emuOutputs := hc.InputsOutputs(moduli[0])
++			if len(nativeOutputs) != 2 || len(emuOutputs) != 2 {
++				return fmt.Errorf("unexpected output layout")
++			}
++			s1, ok := new(big.Int).SetString(s1s, 10)
++			if !ok {
++				return fmt.Errorf("bad ELC_S1")
++			}
++			s2, ok := new(big.Int).SetString(elcEnv("ELC_S2"), 10)
++			if !ok {
++				return fmt.Errorf("bad ELC_S2")
++			}
++			emuOutputs[0].Set(s1)
++			emuOutputs[1].Set(s2)
++			nativeOutputs[0].SetUint64(elcBool("ELC_NEG1"))
++			nativeOutputs[1].SetUint64(elcBool("ELC_NEG2"))
++			return nil
++		}
+ 		moduli := hc.EmulatedModuli()
+ 		if len(moduli) != 1 {
+ 			return fmt.Errorf("expecting one modulus, got %d", len(moduli))

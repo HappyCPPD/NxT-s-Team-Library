@@ -1,0 +1,10 @@
+ pocket calculator
+120
+pwn rev
+
+Author: leo
+1 (100% liked) 0
+
+Become the operator of your pocket calculator!
+
+nc srv01.glacierctf.com 13373

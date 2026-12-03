@@ -1,0 +1,11 @@
+ brainrot
+50
+pwn sweb brainfuck qemu
+
+Author: hweissi
+1 (100% liked) 0
+
+I wrote a brainfuck interpreter!
+I don't know how to sandbox it properly, so i just put it into our educational OS.
+
+nc challs.glacierctf.com 13370

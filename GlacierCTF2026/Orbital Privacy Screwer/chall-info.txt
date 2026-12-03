@@ -1,0 +1,12 @@
+ Orbital Privacy Screwer
+50
+misc
+
+Author: Kobalsky
+1 (100% liked) 0
+
+You better hide well, and you do it fast, because otherwise we will find you,
+and if we have to go to orbit for it, we will.
+
+Flagformat: gctf<something something>
+nc challs.glacierctf.com 13381

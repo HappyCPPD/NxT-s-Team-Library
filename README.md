@@ -20,6 +20,7 @@ dumps are deliberately not included.
 | SpookyCTF | `Spookyctf/` |
 | TFC | `TFC/` |
 | Eyes Open CTF 2026 | `eyesopenctf26/` |
+| GlacierCTF 2026 | `GlacierCTF2026/` |
 | h4ckc0n 2026 | `h4ckc0n_2026/` |
 | HITCON | `hitcon/` |
 | PlatyPwnies 2026 | `platypwnies2026/` |

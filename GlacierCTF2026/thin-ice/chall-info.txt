@@ -1,0 +1,10 @@
+ thin-ice
+152
+git protocol oracle
+
+Author: ansa
+0 0
+
+The ice is thin - pack light.
+
+nc challs.glacierctf.com 13372

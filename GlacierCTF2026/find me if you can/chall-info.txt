@@ -1,0 +1,10 @@
+ find me if you can
+448
+osint iata
+
+Author: leo
+0 0
+
+GVA - VIE
+This is Glacier CTF, what did you expect??
+Flag format: gctf{{Marketed flight/Flightnumber}_{ATC callsign}_{LAT.xx}_{LONG.xx}}

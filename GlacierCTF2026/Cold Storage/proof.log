@@ -1,0 +1,17 @@
+$ python3 solve.py
+LAUNCH> Press [ENTER] to start a new instance
+LAUNCH> [+] https://19dc59f4b335f980a4a2954a3188d133.cold-storage.web.glacierctf.com
+URL: https://19dc59f4b335f980a4a2954a3188d133.cold-storage.web.glacierctf.com
+ctx: targetClassification=restricted&targetSample=Ice-VII
+records: 32
+target: 1972-12-31T23:59:59Z ice-e1512db7
+import 200 recorded=1972-12-31T23%3A59%3A60Z&classification=open&sample=ice-e&ciphertext=84d67d362019269db2bf44f605da6550db1dfba8eeadf9d52bdcd2dc24f8d0ca&tag=ea5b192e10f47ad93dd0e64b7f64c774
+NONCE REUSE CONFIRMED (keystreams match)
+Da=0? True
+H recovered 0xb067c16d5dd88cd8952bf76a18986dd1
+H verified against 2nd pair
+forged C3 99c36b2c725065c9f7fb44d605da6563b274fba8eeadf9d52bdcd2dc24f8d0ca
+forged T3 d83115619b0b67e375d1c5c628e42ee4
+OPEN 200 len 144 message=Record+opened.&classification=restricted&sample=Ice-VII&temperature=-48.2+%C2%B0C&iciness=54%25&flag=gctf%7Bh1gh_prec1s1i0n_m34sur1ng%7D
+
+flag: gctf{h1gh_prec1s1i0n_m34sur1ng}

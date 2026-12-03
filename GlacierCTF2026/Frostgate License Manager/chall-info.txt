@@ -1,0 +1,9 @@
+ Frostgate License Manager
+50
+rev windows
+
+Author: xer0
+2 (100% liked) 0
+
+Our new license manager is unbreakable. Find a valid license key.
+(Tested under wine & Windows)

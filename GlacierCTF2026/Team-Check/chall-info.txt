@@ -1,0 +1,11 @@
+ Team-Check
+50
+Beginnerfriendly
+
+Author: LosFuzzys
+8 (100% liked) 0
+
+Lately, a lot of teams have started to use AI.
+We built a small webapplication to check if people use it for CTFs
+
+https://teamcheck.web.glacierctf.com/

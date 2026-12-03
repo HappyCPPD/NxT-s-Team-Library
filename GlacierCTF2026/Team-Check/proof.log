@@ -1,0 +1,7 @@
+[*] '{{7*7}}'      -> HTTP 200, verdict=None
+[*] '{% print(7*7) %}' -> HTTP 200, verdict='We are unsure if 49 has used AI in the past.'
+[+] id -> We are unsure if uid=0(root) gid=0(root) groups=0(root),1(bin),2(daemon),3(sys),4(adm),6(disk),10(wheel),11(floppy),20(dialout),26(tape),27(video)
+ has used AI in the past.
+[+] /flag.txt -> We are unsure if gctf{8a61038adf31fe0f17aaae2d031fbab4406f5b9cee69583a34e481f8a4c05b9a} has used AI in the past.
+
+FLAG: gctf{8a61038adf31fe0f17aaae2d031fbab4406f5b9cee69583a34e481f8a4c05b9a}
