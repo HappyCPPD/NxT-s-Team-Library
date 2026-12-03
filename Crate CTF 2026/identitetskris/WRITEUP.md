@@ -9,7 +9,9 @@
 
 > Part of the flag has been left on the server, the rest should be nearby.
 
-A decoy "Tomato World" site; the flag is split into fragments spread across several different file formats.
+A cheerful decoy site, **"Tomato World."** The flag isn't in one place: it's broken into **five fragments**, and each fragment hides in a *different file format* — a CSS comment, a PNG image, JSON data, a PDF/TXT, and finally an MP3 — with every stage pointing to the next. The challenge name, *identitetskris* ("identity crisis"), is the pun: each piece of the flag wears a different file-type identity.
+
+**Target:** `http://identitetskris.challs.crate.nu/` (live instance)
 
 ## Challenge
 A decoy "Tomato World" site. The flag is split into **five pieces, each in a different file

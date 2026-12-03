@@ -9,7 +9,9 @@
 
 > Not just a check, but control!
 
-A Swedish cyber-news site ("XML-kontroll 2") with an *Inställningar* (Settings) page that takes a **name** and **country** and parses them as XML server-side.
+A Swedish cyber-security news portal, **"XML-kontroll 2"**. Its *Inställningar* (Settings) page lets a visitor set a username (*Namn*) and a country (*Land*); the server serialises those values into an XML document, parses it, and renders the result back to you. The tagline is the hint: the parser doesn't merely *validate* your input, it lets you *control* the document that gets built, including fields you were never meant to touch.
+
+**Target:** `http://xmlkontroll2.challs.crate.nu/` (live instance)
 
 ## Challenge
 A Swedish cyber-news site ("XML-kontroll 2") with a **Settings** page (`/settings`) containing a

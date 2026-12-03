@@ -9,7 +9,9 @@
 
 > Artists express themselves with music, but the message is not always so clear.
 
-A single audio file (`file.mp3`) with everything hidden in and around it.
+A single MP3, credited to the "artist" **lil hacker** (genre: *forensics*). The music is only a cover story — the ID3 metadata quietly points at data appended after the audio stream and at a message painted into the track's **spectrogram**. Nothing about it is "clear" until you stop listening to the waveform and start looking at everything around it.
+
+**File:** `file.mp3` (~357 KB)
 
 ## Challenge
 A single MP3. The ID3 metadata is full of clues (artist "lil hacker", genre "forensics"):

@@ -9,7 +9,9 @@
 
 > A familiar sound echoes between the villas, suddenly it's just ice cream you can think of.
 
-A C64-style on-screen "music box" (*speldosa*). Enter the correct melody in `<length><note><octave>` notation and the checkpoint returns the flag.
+A retro Commodore-64-style on-screen **"music box"** (*speldosa* — `MELODIPROGRAM V1.0`, `READY.`). You program a tune in `<length><note><octave>` notation and press RUN; the checkpoint only hands over the flag when you reproduce one specific melody: the iconic Swedish **Hemglass** ice-cream-truck jingle. There's no "warmer / colder" feedback, so you have to actually know (or reconstruct) the tune note-for-note.
+
+**Target:** `http://hemglass.challs.crate.nu/` (live instance)
 
 ## Challenge
 A C64-style "music box" (`MELODIPROGRAM V1.0`, `READY.`). You type a melody in the notation

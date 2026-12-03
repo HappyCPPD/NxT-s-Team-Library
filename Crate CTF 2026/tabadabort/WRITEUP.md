@@ -9,7 +9,9 @@
 
 > Review your personal account on tabadabort's website.
 
-"Meridian Ops Intranet — Identity Services." Your account page exposes no visible actions.
+A corporate identity portal, **"Meridian Ops Intranet — Identity Services."** You arrive on your own account page, which simply shows a user id, username and status pulled from `GET /api/users/me`: no buttons, no forms, nothing to click. Everything that matters lives in the API surface the UI never calls, and in an HTTP method the page never uses.
+
+**Target:** `http://tabadabort.challs.crate.nu/` (live instance)
 
 ## Challenge
 "Meridian Ops Intranet — Identity Services". The account page just calls

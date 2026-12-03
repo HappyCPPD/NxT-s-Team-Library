@@ -9,7 +9,9 @@
 
 > The ancient dragons have awoken and the Owl King is asking for your help. It wants you to find an ancient vault which is believed to hold the key for defeating the dragons. The first step is to request aid from the hedgehog sage.
 
-A story-driven forensics/stego chain. The challenge image is delivered as `owl_king.png` (shown as a `.webp` preview in chat).
+The opening chapter of a story-driven steganography quest. You're handed a regal portrait of the crowned **Owl King** — the image file *is* the challenge. To reach the fabled vault you must first "request aid from the hedgehog sage," which in practice means realising the chat preview is a throwaway lossy `.webp` and that the real **lossless `owl_king.png`** hides layer upon layer: embedded SVG data, a base64 image, a password-protected archive, and an XOR-obfuscated JPEG. Peel them apart to reach the sage, who holds **Part I's flag** — and a sealed artifact pointing onward to the vault.
+
+**File:** `owl_king.png` (6 MB; delivered as a `.webp` preview in chat)
 
 ## Key gotcha
 The chat preview was a **133 KB lossy `.webp`** (`1_preview.webp`) — a dead end (clean VP8, standard
