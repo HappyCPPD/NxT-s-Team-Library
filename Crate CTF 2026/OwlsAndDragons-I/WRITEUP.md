@@ -5,6 +5,12 @@
 - **Story:** *"The ancient dragons have awoken and the Owl King is asking for your help… request aid from the hedgehog sage."*
 - **Part I flag:** `cratectf{th4_AMaz1ng_hEdGehog}`
 
+## Challenge Description
+
+> The ancient dragons have awoken and the Owl King is asking for your help. It wants you to find an ancient vault which is believed to hold the key for defeating the dragons. The first step is to request aid from the hedgehog sage.
+
+A story-driven forensics/stego chain. The challenge image is delivered as `owl_king.png` (shown as a `.webp` preview in chat).
+
 ## Key gotcha
 The chat preview was a **133 KB lossy `.webp`** (`1_preview.webp`) — a dead end (clean VP8, standard
 sRGB ICC, no payload). The real artifact was the **6 MB `owl_king.png`** saved in Downloads. Lossless

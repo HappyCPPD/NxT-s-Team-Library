@@ -5,6 +5,12 @@
 - **Hint:** *"Not just a check, but control!"*
 - **Flag:** `cratectf{varför_skriver_jag_mitt_lösenord_så_här?}`
 
+## Challenge Description
+
+> Not just a check, but control!
+
+A Swedish cyber-news site ("XML-kontroll 2") with an *Inställningar* (Settings) page that takes a **name** and **country** and parses them as XML server-side.
+
 ## Challenge
 A Swedish cyber-news site ("XML-kontroll 2") with a **Settings** page (`/settings`) containing a
 `name` + `country` form that POSTs `multipart/form-data`. The action URL carried a `?debug=0`

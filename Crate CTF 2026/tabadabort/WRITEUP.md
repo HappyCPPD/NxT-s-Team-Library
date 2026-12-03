@@ -5,6 +5,12 @@
 - **Prompt:** *"Review your personal account on tabadabort's website."*
 - **Flag:** `cratectf{ovanlig_http_metod}` ("unusual HTTP method")
 
+## Challenge Description
+
+> Review your personal account on tabadabort's website.
+
+"Meridian Ops Intranet — Identity Services." Your account page exposes no visible actions.
+
 ## Challenge
 "Meridian Ops Intranet — Identity Services". The account page just calls
 `GET /api/users/me` → `{id: 6113, username, status: "active", …}`. No visible actions.

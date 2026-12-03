@@ -5,6 +5,12 @@
 - **Theme:** *"A familiar sound echoes between the villas, suddenly it's just ice cream you can think of."* (the Swedish **Hemglass** ice-cream-truck jingle)
 - **Flag:** `cratectf{sm4aRRigt_med_glass}`
 
+## Challenge Description
+
+> A familiar sound echoes between the villas, suddenly it's just ice cream you can think of.
+
+A C64-style on-screen "music box" (*speldosa*). Enter the correct melody in `<length><note><octave>` notation and the checkpoint returns the flag.
+
 ## Challenge
 A C64-style "music box" (`MELODIPROGRAM V1.0`, `READY.`). You type a melody in the notation
 `<length><note><octave>` (e.g. `4C4`, `2.G4`) and press RUN. The melody text is POSTed to

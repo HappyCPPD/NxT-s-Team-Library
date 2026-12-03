@@ -5,6 +5,12 @@
 - **Hint:** *"Artists express themselves with music, but the message is not always so clear."*
 - **Flag:** `cratectf{kunde_inte_höra_den_komma}` ("couldn't hear it coming")
 
+## Challenge Description
+
+> Artists express themselves with music, but the message is not always so clear.
+
+A single audio file (`file.mp3`) with everything hidden in and around it.
+
 ## Challenge
 A single MP3. The ID3 metadata is full of clues (artist "lil hacker", genre "forensics"):
 

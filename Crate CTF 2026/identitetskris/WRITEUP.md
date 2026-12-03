@@ -5,6 +5,12 @@
 - **Hint:** *"Part of the flag has been left on the server, the rest should be nearby."*
 - **Flag:** `cratectf{flera_sorters_filer}` ("several kinds of files")
 
+## Challenge Description
+
+> Part of the flag has been left on the server, the rest should be nearby.
+
+A decoy "Tomato World" site; the flag is split into fragments spread across several different file formats.
+
 ## Challenge
 A decoy "Tomato World" site. The flag is split into **five pieces, each in a different file
 FORMAT** — the "identity crisis" is that every fragment lives as a different file type, and each
